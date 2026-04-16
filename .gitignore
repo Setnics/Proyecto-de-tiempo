@@ -1,0 +1,22 @@
+.dotnet/
+.nuget/
+.templateengine/
+.agents/
+bin/
+obj/
+**/bin/
+**/obj/
+**/App_Data/
+dist/*
+!dist/WorkTracker.Local.ps1
+!dist/WorkTracker.Local.cmd
+!dist/appsettings.json
+!dist/appsettings.Development.json
+!dist/WorkTracker.Api.staticwebassets.endpoints.json
+work/
+Tiempo seguido/
+*.log
+dotnet-install.ps1
+*.user
+*.suo
+*.nupkg

@@ -1,0 +1,6 @@
+@WorkTracker.Api_HostAddress = http://localhost:5022
+
+GET {{WorkTracker.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

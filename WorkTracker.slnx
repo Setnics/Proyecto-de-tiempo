@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WorkTracker.Api/WorkTracker.Api.csproj" />
+    <Project Path="src/WorkTracker.Client/WorkTracker.Client.csproj" />
+    <Project Path="src/WorkTracker.Contracts/WorkTracker.Contracts.csproj" />
+    <Project Path="src/WorkTracker.Domain/WorkTracker.Domain.csproj" />
+    <Project Path="src/WorkTracker.Launcher/WorkTracker.Launcher.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WorkTracker.Tests/WorkTracker.Tests.csproj" />
+  </Folder>
+</Solution>
